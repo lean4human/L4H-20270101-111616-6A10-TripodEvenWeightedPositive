@@ -9,5 +9,34 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20270101-111616-6A10-TripodEvenWeightedPositive",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "9569b66f26cc086ae2062ba9baaff091101f6c6c4bab256bbd945c35abdde717",
+      "source": {
+        "revision": "5fb22d9a7d5cada6d0be80cb481f1e0b8ed1d58b",
+        "path": "README.md",
+        "sha256": "eb4e533204304223b0eaf1cd364888d13cbc62698973267745c22acfcebab758",
+        "authors": [
+          "George E. Andrews",
+          "Mohamed El Bachraoui"
+        ],
+        "locator": "Section 3, page 10, Conjecture 3.6, even-center assertion",
+        "prior_credit": "This statement is due to George E. Andrews and Mohamed El Bachraoui."
+      },
+      "reading": {
+        "en": {
+          "statement": "Every coefficient of $(q^4;q^4)_\\infty E_{-1,-1,1}(q)$ is nonnegative.",
+          "title": "Nonnegativity of the weighted even-center tripod series",
+          "value": "Determine the coefficient assertion for nonnegativity of the weighted even-center tripod series in every degree."
+        },
+        "zh": {
+          "statement": "$(q^4;q^4)_\\infty E_{-1,-1,1}(q)$ 的每一项系数均非负。",
+          "title": "偶中心三叉分拆乘积级数的非负性",
+          "value": "判定该级数在全部指定次数上的系数性质。"
+        }
+      }
+    }
+  }
 }
