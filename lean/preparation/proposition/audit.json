@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The first three coefficients are one, one and three. Independent exact arithmetic checks the range through degree one hundred sixty.",
+      "clause": "even-weighted",
+      "conclusion": "Every coefficient after multiplication by the product over degrees divisible by four is nonnegative.",
+      "definitions": "The finite coefficient extractor uses the corresponding side spacing, leading monomial weights and tower factors from the pinned displayed definition.",
+      "dependencies": "Finite truncation leaves the compared coefficients unchanged. Weighted rows use the displayed product with the specified spacing.",
+      "hypotheses": "The coefficient is taken from the stated sign specialization of the source series, with the degree bounds in the exact conjecture.",
+      "nonvacuity": "The stated sign choices can all be substituted in the integer series. The explicitly checked low-degree values give an instance of the intended domain.",
+      "quantifiers": "Every degree in the even-center family with two negative branches and positive tower.",
+      "scope_and_credit": "Andrews and El Bachraoui give this exact assertion in the frozen source. The finite checks leave the conjecture's unbounded domain intact.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4e00cc5dd2bc0b4b70bf6430a1e9bd78c1ff326918c95dc66abdb6cad8f1e00d",
+  "repository": "lean4human/L4H-20270101-111616-6A10-TripodEvenWeightedPositive",
+  "reviewer_operation": "site-review-IM0FHUhPghx5_pz0ym2ac0nHD7gY9bnRy_9afHQLuNA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The assigned source proposition concerns every degree in the even-center family with two negative branches and positive tower. Every coefficient after multiplication by the product over degrees divisible by four is nonnegative. The first three coefficients are one, one and three. Independent exact arithmetic checks the range through degree one hundred sixty. The Lean clause preserves those restrictions and makes the corresponding assertion on integer coefficients.",
+  "source_digest": "eb4e533204304223b0eaf1cd364888d13cbc62698973267745c22acfcebab758",
+  "target_id": "proposition"
+}
